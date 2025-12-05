@@ -1,0 +1,5 @@
+{
+  "name": "PitchPerfect Team Manager",
+  "description": "A comprehensive soccer team management app allowing coaches to schedule sessions and manage fines, while players can vote on attendance and track their standing.",
+  "requestFramePermissions": []
+}
